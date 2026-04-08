@@ -1,0 +1,20 @@
+# Tic-Tac-Toe AI — requirements.txt
+# ===================================
+# This project uses ONLY Python standard library modules.
+# No pip install required.
+#
+# Standard library modules used:
+#   - tkinter   (GUI — ships with CPython)
+#   - math      (math.inf for Alpha-Beta initialization)
+#   - random    (Easy/Medium move randomization)
+#   - argparse  (CLI argument parsing)
+#   - threading (future-proofing for async AI moves)
+#
+# Python version requirement: 3.10+
+#   (uses union type hints: X | Y, and list[str] generics)
+#
+# On Ubuntu/Debian, if tkinter is missing:
+#   sudo apt-get install python3-tk
+#
+# On macOS (Homebrew Python):
+#   brew install python-tk
